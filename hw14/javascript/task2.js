@@ -2,9 +2,16 @@
 // Задача 2. Розробити функцію, у яку передають об’єкт (день, місяць, рік).
 // Визначити, який буде рік через N місяців.
 if (confirm('Почати тестування?')) {
-    function getYearAfterMonths(date, monthsToAdd) {
+    // 1.Варіант
+    // function getYearAfterMonths(date: DateInfo, monthsToAdd: number): number {
+    //   const MONTHS_IN_YEAR = 12
+    //   const { month, year } = date
+    //   return Math.floor((monthsToAdd - 1 + month) / MONTHS_IN_YEAR) + year
+    // }
+    // 2.Варіант
+    function getYearAfterMonths({ month, year }, monthsToAdd) {
         const MONTHS_IN_YEAR = 12;
-        const { month, year } = date;
+        // const { month, year } = date
         return Math.floor((monthsToAdd - 1 + month) / MONTHS_IN_YEAR) + year;
     }
     const date = {

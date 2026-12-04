@@ -7,9 +7,16 @@ if (confirm('Почати тестування?')) {
     month: number
     year: number
   }
-  function getYearAfterMonths(date: DateInfo, monthsToAdd: number): number {
+  // 1.Варіант
+  // function getYearAfterMonths(date: DateInfo, monthsToAdd: number): number {
+  //   const MONTHS_IN_YEAR = 12
+  //   const { month, year } = date
+  //   return Math.floor((monthsToAdd - 1 + month) / MONTHS_IN_YEAR) + year
+  // }
+
+  // 2.Варіант
+  function getYearAfterMonths({ month, year }: DateInfo, monthsToAdd: number): number {
     const MONTHS_IN_YEAR = 12
-    const { month, year } = date
     return Math.floor((monthsToAdd - 1 + month) / MONTHS_IN_YEAR) + year
   }
   const date = {
